@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>Surprise 💖</title>
+</head>
+<body style="text-align:center; margin-top:100px;">
+
+  <h1>กดปุ่มสิ 💖</h1>
+
+  <button onclick="playMusic()" style="font-size:20px; padding:10px 20px;">
+    เล่นเพลง
+  </button>
+
+  <audio id="song">
+    <!-- 🎶 เพลงตัวอย่างฟรี (Pixabay royalty-free) -->
+    <source src="https://youtu.be/pyGU-UudvrM?si=ZH-MzrlfdrLZDGE8.mp3" type="audio/mpeg">
+  </audio>
+
+  <script>
+    function playMusic() {
+      const audio = document.getElementById("song");
+      audio.play();
+    }
+  </script>
+
+</body>
+</html>
